@@ -1,0 +1,68 @@
+{
+  "aesthetic_name": "Terminal-Dieter",
+  "rationale": "Swiss-grid editorial crossed with monospace terminal. Cream paper + ink black + one electric-lime accent. Visible grid lines, mono command prompts as decorative anchors, a blood-red BETA tag. Feels built-by-a-dev-for-devs, not a generic SaaS template.",
+  "color_palette": {
+    "paper": "#F4F1EA",
+    "paper_deep": "#EBE6D9",
+    "ink": "#111111",
+    "ink_soft": "#2A2A2A",
+    "muted": "#6B6B6B",
+    "rule": "#1A1A1A",
+    "accent_lime": "#C6F24E",
+    "accent_lime_ink": "#0E1A00",
+    "flag_red": "#D8321E",
+    "code_bg": "#0E0E0E",
+    "code_fg": "#F4F1EA",
+    "code_comment": "#7A7A7A",
+    "code_lime": "#C6F24E"
+  },
+  "typography": {
+    "headline": {
+      "family": "Fraunces",
+      "weights": [400, 700, 900],
+      "opsz": "144",
+      "notes": "High-contrast serif, large optical size, tight tracking at display sizes. Use italic for emphasis, never bold italic together."
+    },
+    "body": {
+      "family": "Geist",
+      "weights": [400, 500, 600],
+      "notes": "Clean neo-grotesque. Only used for paragraph body and small UI."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": [400, 500, 700],
+      "notes": "Used for: /taw command blocks, eyebrow labels, numeric indices (01., 02.), pricing figures, footer metadata. Mono IS part of the brand, not just code."
+    },
+    "scale": {
+      "hero": "clamp(64px, 9vw, 144px)",
+      "h2": "clamp(40px, 5vw, 72px)",
+      "h3": "28px",
+      "body": "17px",
+      "small": "13px",
+      "mono_eyebrow": "12px tracked +160"
+    }
+  },
+  "motion_principles": [
+    "Page-load stagger: grid rules draw in (left-to-right) -> eyebrow fades -> hero line types char-by-char (mono cursor blink) -> body + CTA ease up 12px.",
+    "Hover states are instant and ink-based: links get a lime underline that swipes in 120ms from left, no color fade.",
+    "Scroll: diagonal marquee ticker runs at fixed speed; section numbers (01./02./...) stick to the left margin as you scroll past their section.",
+    "Reduced motion: everything collapses to fades, typing animation prints the full string immediately, marquee stops.",
+    "Easing: use cubic-bezier(0.2, 0.8, 0.2, 1) for UI; linear for the marquee and cursor blink."
+  ],
+  "do": [
+    "Show grid lines, section numbers (01./02./03.), and a visible baseline ruler on the hero. Structure IS the decoration.",
+    "Use the lime accent surgically: one CTA button, underline-on-hover, one highlighter swatch behind a key word. Never as background fill for entire sections.",
+    "Treat mono type as brand: eyebrow kickers, filenames, command prompts, pricing numbers, timestamps in footer. Mix mono + serif on the same line — it reads intentional."
+  ],
+  "dont": [
+    "No purple/blue gradients, no glassmorphism, no glow shadows, no dark-mode-by-default, no blurred blob backgrounds. That's the exact AI-slop we're avoiding.",
+    "No Inter, no Roboto, no system-ui for display. If a font falls back to sans-serif, the page still ships because the mono + Fraunces combo carries the identity.",
+    "No stock 3-column feature grid with icon circles. Features are a numbered editorial list (01–12) with hanging indents and mono metadata in the gutter."
+  ],
+  "signature_details": [
+    "Ticker: a single diagonal marquee (-3deg) between Hero and Demo listing real /taw commands separated by lime bullets.",
+    "Command blocks render like a real terminal (ink bg, cream fg, line numbers) with a lime prompt glyph `$`.",
+    "Footer is a 12-column mono grid with timestamps, commit hash (fake but realistic), and a blinking lime cursor at end of last line.",
+    "Section numbers (01./02./...) live in the left gutter in mono, offset from the baseline, acting as navigational anchors."
+  ]
+}

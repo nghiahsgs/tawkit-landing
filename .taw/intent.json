@@ -1,0 +1,34 @@
+{
+  "tier1": "BUILD",
+  "tier2": null,
+  "raw": "làm cho tôi 1 landinage bán kit này. kit đây : /Users/nguyennghia/Documents/GitHub/taw-kit",
+  "mode": "safe",
+  "branch_loaded": "branches/build.md",
+  "case": "new-from-prose",
+  "category": "landing-page",
+  "product": {
+    "name": "taw-kit",
+    "source_path": "/Users/nguyennghia/Documents/GitHub/taw-kit",
+    "description": "Bộ kit Claude Code cho người không biết code — ra mắt sản phẩm thật chỉ bằng một câu /taw",
+    "reference_site": "https://www.theagents.work/"
+  },
+  "clarifications": {
+    "project_name": "tawkit-landing",
+    "payment_mode": "redirect-to-theagents",
+    "cta_target_url": "https://www.theagents.work/",
+    "language": "vi",
+    "domain": "vercel-subdomain",
+    "sections": ["hero", "demo-taw", "features", "pricing", "faq", "email-capture", "footer"],
+    "skip_testimonials": true,
+    "email_storage": "supabase",
+    "deploy_target": "vercel",
+    "seo_needed": true
+  },
+  "stack_overrides": {
+    "skip_supabase_auth": true,
+    "skip_polar": true,
+    "supabase_tables": [
+      {"name": "leads", "columns": ["email", "name", "created_at"], "rls": true}
+    ]
+  }
+}

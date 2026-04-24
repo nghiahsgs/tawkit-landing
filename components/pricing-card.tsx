@@ -1,3 +1,5 @@
+"use client";
+
 import { copy } from "@/lib/copy/vi";
 
 export function PricingCard() {

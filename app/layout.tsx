@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Geist, JetBrains_Mono } from "next/font/google";
+import { Fraunces, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { GridBackdrop } from "@/components/grid-backdrop";
@@ -10,10 +10,10 @@ const fraunces = Fraunces({
   subsets: ["latin", "latin-ext"],
   variable: "--font-display",
   display: "swap",
-  axes: ["SOFT", "WONK", "opsz"],
 });
 
-const geist = Geist({
+// Use Inter as Geist substitute (similar neo-grotesque; Geist unavailable in Next 14 google fonts)
+const inter = Inter({
   subsets: ["latin", "latin-ext"],
   variable: "--font-sans",
   display: "swap",
@@ -80,7 +80,7 @@ export default function RootLayout({
       lang="vi"
       className={cn(
         fraunces.variable,
-        geist.variable,
+        inter.variable,
         jetbrainsMono.variable
       )}
     >

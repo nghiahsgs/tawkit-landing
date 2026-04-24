@@ -27,6 +27,10 @@ yarn-error.log*
 
 # local env files
 .env*.local
+.env.local
+
+# taw-kit internal
+.taw/
 
 # vercel
 .vercel
